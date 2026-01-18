@@ -1,0 +1,28 @@
+2026-01-18 14:39:52,017 - ScalableWorker - INFO - Scalable Worker initialized: worker-gokul
+2026-01-18 14:39:52,017 - ScalableWorker - INFO - Starting Scalable Worker: worker-gokul
+2026-01-18 14:40:02,025 - ScalableWorker - ERROR - Registration failed: timed out
+2026-01-18 14:40:02,026 - ScalableWorker - ERROR - Failed to register with master. Exiting.
+2026-01-18 14:42:51,032 - ScalableWorker - INFO - Scalable Worker initialized: worker-gokul
+2026-01-18 14:42:51,033 - ScalableWorker - INFO - Starting Scalable Worker: worker-gokul
+2026-01-18 14:42:51,033 - ScalableWorker - INFO - Registration attempt 1/3 to 100.114.86.91:5000
+2026-01-18 14:43:01,042 - ScalableWorker - WARNING - Registration attempt 1 timed out
+2026-01-18 14:43:01,042 - ScalableWorker - INFO - Retrying in 5 seconds...
+2026-01-18 14:43:06,042 - ScalableWorker - INFO - Registration attempt 2/3 to 100.114.86.91:5000
+2026-01-18 14:43:16,053 - ScalableWorker - WARNING - Registration attempt 2 timed out
+2026-01-18 14:43:16,054 - ScalableWorker - INFO - Retrying in 5 seconds...
+2026-01-18 14:43:21,054 - ScalableWorker - INFO - Registration attempt 3/3 to 100.114.86.91:5000
+2026-01-18 14:43:31,065 - ScalableWorker - WARNING - Registration attempt 3 timed out
+2026-01-18 14:43:31,065 - ScalableWorker - ERROR - Failed to register after 3 attempts. Is the master running on 100.114.86.91:5000?
+2026-01-18 14:43:31,066 - ScalableWorker - ERROR - Failed to register with master. Exiting.
+2026-01-18 14:53:10,436 - ScalableWorker - INFO - Async Scalable Worker initialized: worker-gokul
+2026-01-18 14:53:10,437 - ScalableWorker - INFO - Starting Async Scalable Worker: worker-gokul
+2026-01-18 14:53:10,437 - ScalableWorker - INFO - Registration attempt 1/3 to 100.114.86.91:5000
+2026-01-18 14:53:15,442 - ScalableWorker - WARNING - Registration attempt 1 timed out
+2026-01-18 14:53:15,442 - ScalableWorker - INFO - Retrying in 2 seconds...
+2026-01-18 14:53:17,445 - ScalableWorker - INFO - Registration attempt 2/3 to 100.114.86.91:5000
+2026-01-18 14:53:22,449 - ScalableWorker - WARNING - Registration attempt 2 timed out
+2026-01-18 14:53:22,450 - ScalableWorker - INFO - Retrying in 2 seconds...
+2026-01-18 14:53:24,452 - ScalableWorker - INFO - Registration attempt 3/3 to 100.114.86.91:5000
+2026-01-18 14:53:29,457 - ScalableWorker - WARNING - Registration attempt 3 timed out
+2026-01-18 14:53:29,458 - ScalableWorker - ERROR - Failed to register after 3 attempts
+2026-01-18 14:53:29,458 - ScalableWorker - ERROR - Failed to register with master. Exiting.
